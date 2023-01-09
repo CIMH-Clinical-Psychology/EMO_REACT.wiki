@@ -26,4 +26,8 @@ REMARKS:
 * Features extracted in Beta and Gamma frequencies were the most accurate
 * Alpha band is useful for predicting valence
 * Explore more about the combination between features and regressors/classifiers (since entropy features in combination with RF showed good results for analyzing ECG signals.)
+***
+
+### Decoding subjective emotional arousal from EEG during an immersive virtual reality experience
+[`Hofmann, 2021`](https://doi.org/10.7554/eLife.64812)
 
