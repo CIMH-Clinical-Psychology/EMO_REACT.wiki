@@ -70,3 +70,5 @@ Results:
 > * Disgust --> RF + Fisher (90.23%) using *Higuchi*
 > * Fear --> KNN + Fisher (83.39%) using *Higuchi*
 > * Sadness --> SVM + Fisher (86.43%) using *Higuchi*
+
+Remarks: Deep learning models were not really significantly robust compared to SVM, KNN, LDA, etc. 
